@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Память УлГТУ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-group">
+                <img src="logo.png" alt="Лого" class="logo-img">
+                <span class="logo-text">Память УлГТУ</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-banner">
+            <div class="container">
+                <h1 class="title-left text-outline-white">Память сильнее времени</h1>
+            </div>
+        </section>
+
+        <section class="heroes-section">
+            <div class="container">
+                <h2 class="blue-text-left text-outline-white">Герои среди нас</h2>
+                <p class="subtitle text-outline-white">Выпускники УлГТУ, герои СВО</p>
+
+                <div class="slider-wrapper">
+                    <button class="arrow prev" id="prevBtn">❮</button>
+                    <div class="slider-container">
+                        <div class="slider-track" id="slider">
+                            <div class="hero-card" data-img="heroes/hero1.jpg">
+                                <img src="heroes/hero1.jpg" alt="Денис Шамарин">
+                                <div class="hero-info">
+                                    <h3>Шамарин Денис Алексеевич</h3>
+                                    <p class="years">07.01.2002 – 06.01.2024</p>
+                                    <p class="study">Колледж экономики и информатики им. А.Н. Афанасьева (2021 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero2.jpg">
+                                <img src="heroes/hero2.jpg" alt="Павел Соколов">
+                                <div class="hero-info">
+                                    <h3>Соколов Павел Юрьевич</h3>
+                                    <p class="years">26.06.1988 - 10.11.2023</p>
+                                    <p class="study">Заочно-вечерний факультет (2023 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero3.jpg">
+                                <img src="heroes/hero3.jpg" alt="Алексей Борисов">
+                                <div class="hero-info">
+                                    <h3>Борисов Алексей Сергеевич</h3>
+                                    <p class="years">17.04.1989 - 04.10.2022</p>
+                                    <p class="study">Машиностроительный факультет (2011 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero4.jpg">
+                                <img src="heroes/hero4.jpg" alt="Вячеслав Белов">
+                                <div class="hero-info">
+                                    <h3>Белов Вячеслав Вячеславович</h3>
+                                    <p class="years">09.09.1993 – 09.01.2025</p>
+                                    <p class="study">Машиностроительный факультет (2015 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero5.jpg">
+                                <img src="heroes/hero5.jpg" alt="Денис Батраев">
+                                <div class="hero-info">
+                                    <h3>Батраев Денис Шамилевич</h3>
+                                    <p class="years">22.11.1982 – 25.05.2022</p>
+                                    <p class="study">Энергетический факультет (2005 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero6.jpg">
+                                <img src="heroes/hero6.jpg" alt="Ринат Горбылев">
+                                <div class="hero-info">
+                                    <h3>Горбылев Ринат Валентинович</h3>
+                                    <p class="years">28.04.1979 – 02.09.2023</p>
+                                    <p class="study">Заочно-вечерний факультет (2007 г.), транспортно-грузовой отдел (2000-2008 гг.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero7.jpg">
+                                <img src="heroes/hero7.jpg" alt="Павел Ярошевич">
+                                <div class="hero-info">
+                                    <h3>Ярошевич Павел Вячеславович</h3>
+                                    <p class="years">15.04.1991 - 01.12.2024</p>
+                                    <p class="study">Строительный факультет (2009)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero8.jpg">
+                                <img src="heroes/hero8.jpg" alt="Денис Алонсо">
+                                <div class="hero-info">
+                                    <h3>Алонсо Денис Алексеевич</h3>
+                                    <p class="years">04.12.2001 - 04.09.2023</p>
+                                    <p class="study">Радиотехнический факультет (2021 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero9.jpg">
+                                <img src="heroes/hero9.jpg" alt="Максим Раков">
+                                <div class="hero-info">
+                                    <h3>Раков Максим Сергеевич</h3>
+                                    <p class="years">06.03.2000 – 20.05.2022</p>
+                                    <p class="study">Колледж экономики и информатики (2020 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero10.jpg">
+                                <img src="heroes/hero10.jpg" alt="Дмитрий Голубев">
+                                <div class="hero-info">
+                                    <h3>Голубев Дмитрий Сергеевич</h3>
+                                    <p class="years">08.12.1975 — 12.06.2024</p>
+                                    <p class="study">Гуманитарный факультет (1997 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero11.jpg">
+                                <img src="heroes/hero11.jpg" alt="Сергей Парменов">
+                                <div class="hero-info">
+                                    <h3>Парменов Сергей Евгеньевич</h3>
+                                    <p class="years">23.05.1984 - 24.12.2023</p>
+                                    <p class="study">Радиотехнический факультет (2007 г.)</p>
+                                </div>
+                            </div>
+                            <div class="hero-card" data-img="heroes/hero12.jpg">
+                                <img src="heroes/hero12.jpg" alt="Зуфяр Зайнуллов">
+                                <div class="hero-info">
+                                    <h3>Зайнуллов Зуфяр Аскарьевич</h3>
+                                    <p class="years">16.02.1986 — 27.02.2025</p>
+                                    <p class="study">Инженерно-экономический факультет (2008 г.)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="arrow next" id="nextBtn">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="events-section">
+            <div class="container">
+                <h2 class="blue-text-left text-outline-white">Прошедшие мероприятия в УлГТУ на тему СВО</h2>
+                <div class="event-container">
+                    <img src="event.jpg" alt="Мероприятие" class="event-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="news-section">
+            <div class="container">
+                <div class="news-block">
+                    <h3>В УлГТУ открылась мемориальная зона, посвященная участникам СВО</h3>
+                    <p>Сегодня почетные гости, преподаватели и студенты отдали дань памяти тем, кто мужественно исполнял свой долг и сражался за Родину:</p>
+                    <ul>
+                        <li>Денис Алексеевич Шамарин — выпускник колледжа экономики и информатики</li>
+                        <li>Павел Юрьевич Соколов — учился на заочно-вечернем факультете</li>
+                        <li>Денис Шамилевич Батраев — окончил энергетический факультет</li>
+                        <li>Денис Алексеевич Алонсо — учился на радиотехническом факультете</li>
+                        <li>Вячеслав Вячеславович Белов — выпускник машиностроительного факультета</li>
+                        <li>Павел Вячеславович Ярошевич — учился на строительном факультете</li>
+                        <li>Алексей Сергеевич Борисов — окончил машиностроительный факультет</li>
+                        <li>Ринат Валентинович Горбылев — сотрудник транспортно-грузового отдела</li>
+                    </ul>
+                    <p>Их мужество и самоотверженность навсегда останутся в наших сердцах! Мы гордимся нашими героями!</p>
+                    <p class="news-link"><a href="https://ulstu.ru/news/13580/" target="_blank">Подробнее: ulstu.ru/news/13580/</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <strong>Контакты:</strong> г. Ульяновск, ул. Северный Венец, 32 | priem@ulstu.ru
+        </div>
+    </footer>
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
